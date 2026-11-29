@@ -9,7 +9,7 @@ def seed_map(inp, dest, source, n):
 
 
 def main(aocd: AOCD):
-    aocd.get_example()
+    #aocd.get_example()
     inp = aocd.slist_split_at('\n\n')
 
     a = 1e10
@@ -29,10 +29,10 @@ def main(aocd: AOCD):
 
    
     pairs = list(zip(seeds[::2], seeds[1::2]))
-    ranges = [range(p[0], p[0] + p[1] + 1) for p in pairs]
+    #ranges = [range(p[0], p[0] + p[1] + 1) for p in pairs]
 
     aocd.p1(a)
-    aocd.p2(b)
+    #aocd.p2(b)
 
 if __name__ == '__main__':
     import time
